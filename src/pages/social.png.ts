@@ -28,7 +28,7 @@ export const GET: APIRoute = async () => {
         padding: "0 80px",
         backgroundColor: colors.beige,
         color: colors.fg,
-        fontFamily: "Inter",
+        fontFamily: "Hanken Grotesk",
       },
       h(
         "div",
@@ -51,11 +51,11 @@ export const GET: APIRoute = async () => {
         h(
           "div",
           {
-            fontFamily: "Bricolage Grotesque",
+            fontFamily: "Newsreader",
             fontSize: 64,
-            fontWeight: 700,
+            fontWeight: 600,
             lineHeight: 1.02,
-            letterSpacing: -1.5,
+            letterSpacing: -0.6,
           },
           headline,
         ),

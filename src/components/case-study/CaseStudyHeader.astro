@@ -55,10 +55,10 @@ const translucent = lightText ? "bg-black/25 hover:bg-black/35" : "bg-white/50 h
         {eyebrow && <p class="text-[.8125rem] font-semibold tracking-[0.08em] uppercase">{eyebrow}</p>}
         <h1
           class:list={[
-            "font-display tracking-[-0.03em]",
+            "font-display tracking-[-0.02em]",
             title.length > 20
-              ? "text-[clamp(2.25rem,5vw,4.5rem)] leading-[1.02] font-bold"
-              : "text-[clamp(3.5rem,8vw,7rem)] leading-[.95] font-extrabold",
+              ? "text-[clamp(2.25rem,5vw,4.5rem)] leading-[1.02] font-semibold"
+              : "text-[clamp(3.5rem,8vw,7rem)] leading-[.95] font-bold",
           ]}
           style={header.titleColor && `color: ${header.titleColor}`}
         >

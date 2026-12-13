@@ -12,7 +12,7 @@ import sharp from "sharp";
 import { socialImageSize } from "../data/site";
 
 /** Bump when the images' design changes, so social networks fetch them again. */
-const designVersion = 2;
+const designVersion = 3;
 
 export const { width, height } = socialImageSize;
 
@@ -69,21 +69,21 @@ export function fit(image: { width: number; height: number }, maxWidth: number, 
 }
 
 export async function renderPNG(element: unknown): Promise<Response> {
-  const [display700, display800, sans500, sans600] = await Promise.all([
-    font("bricolage-grotesque", 700),
-    font("bricolage-grotesque", 800),
-    font("inter", 500),
-    font("inter", 600),
+  const [display600, display700, sans500, sans600] = await Promise.all([
+    font("newsreader", 600),
+    font("newsreader", 700),
+    font("hanken-grotesk", 500),
+    font("hanken-grotesk", 600),
   ]);
 
   const svg = await satori(element as Parameters<typeof satori>[0], {
     width,
     height,
     fonts: [
-      { name: "Bricolage Grotesque", data: display700, weight: 700, style: "normal" },
-      { name: "Bricolage Grotesque", data: display800, weight: 800, style: "normal" },
-      { name: "Inter", data: sans500, weight: 500, style: "normal" },
-      { name: "Inter", data: sans600, weight: 600, style: "normal" },
+      { name: "Newsreader", data: display600, weight: 600, style: "normal" },
+      { name: "Newsreader", data: display700, weight: 700, style: "normal" },
+      { name: "Hanken Grotesk", data: sans500, weight: 500, style: "normal" },
+      { name: "Hanken Grotesk", data: sans600, weight: 600, style: "normal" },
     ],
   });
 

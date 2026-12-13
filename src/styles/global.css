@@ -1,11 +1,11 @@
-@import "@fontsource-variable/bricolage-grotesque/opsz.css";
-@import "@fontsource-variable/inter";
+@import "@fontsource-variable/newsreader/opsz.css";
+@import "@fontsource-variable/hanken-grotesk";
 @import "tailwindcss";
 
 @theme {
   /* Typography */
-  --font-display: "Bricolage Grotesque Variable", sans-serif;
-  --font-sans: "Inter Variable", system-ui, sans-serif;
+  --font-display: "Newsreader Variable", Georgia, serif;
+  --font-sans: "Hanken Grotesk Variable", system-ui, sans-serif;
 
   /*
    * Palette. Dark values are set further down, under prefers-color-scheme. "white"

@@ -56,7 +56,7 @@ export const GET: APIRoute<Props> = async ({ props: { project } }) => {
   const { header, illustration: picture } = project.data;
   const { eyebrow, title, subtitle, band } = caseStudyHeader(project);
   const long = title.length > 20;
-  // Short titles shrink so their longest word fits (Bricolage's letters average ~.6em).
+  // Short titles shrink so their longest word fits (Newsreader's letters average ~.55em).
   const longestWord = Math.max(...title.split(" ").map((word) => word.length));
 
   const background = picture?.backgroundImage && {
@@ -81,7 +81,7 @@ export const GET: APIRoute<Props> = async ({ props: { project } }) => {
         backgroundColor: band,
         ...background,
         color: header.foreground,
-        fontFamily: "Inter",
+        fontFamily: "Hanken Grotesk",
       },
       h(
         "div",
@@ -102,11 +102,11 @@ export const GET: APIRoute<Props> = async ({ props: { project } }) => {
         h(
           "div",
           {
-            fontFamily: "Bricolage Grotesque",
-            fontSize: long ? 68 : Math.min(112, Math.floor(textWidth / (longestWord * 0.6))),
-            fontWeight: long ? 700 : 800,
+            fontFamily: "Newsreader",
+            fontSize: long ? 68 : Math.min(112, Math.floor(textWidth / (longestWord * 0.55))),
+            fontWeight: long ? 600 : 700,
             lineHeight: long ? 1.02 : 0.95,
-            letterSpacing: long ? -1.5 : -3,
+            letterSpacing: long ? -0.7 : -2,
             ...(header.titleColor && { color: header.titleColor }),
           },
           title,
@@ -116,9 +116,9 @@ export const GET: APIRoute<Props> = async ({ props: { project } }) => {
               h(
                 "div",
                 {
-                  fontFamily: "Bricolage Grotesque",
+                  fontFamily: "Newsreader",
                   fontSize: subtitle.length > 80 ? 28 : 34,
-                  fontWeight: 700,
+                  fontWeight: 600,
                   lineHeight: 1.2,
                 },
                 subtitle,

@@ -118,13 +118,13 @@ const label = "text-xs font-semibold tracking-[0.08em] text-fg-subtle uppercase"
 
         {highlights && (
           <section class="flex flex-col gap-5" aria-labelledby="highlights-title">
-            <h2 id="highlights-title" class="font-display text-[1.75rem] font-bold">
+            <h2 id="highlights-title" class="font-display text-[1.75rem] font-semibold">
               {highlights.title}
             </h2>
             <ul class:list={["grid gap-4 sm:grid-cols-2", highlights.items.length % 3 === 0 && "lg:grid-cols-3"]}>
               {highlights.items.map(({ title, text }) => (
                 <li class="card flex flex-col gap-2 p-6">
-                  <h3 class="font-display text-xl font-bold">{title}</h3>
+                  <h3 class="font-display text-xl font-semibold">{title}</h3>
                   <p class="text-base/normal text-fg-muted">{text}</p>
                 </li>
               ))}
@@ -135,7 +135,7 @@ const label = "text-xs font-semibold tracking-[0.08em] text-fg-subtle uppercase"
         {subprojects.map(({ id, data, Content: SubprojectContent }) => (
           <section id={id} class="card flex flex-col gap-4 rounded-3xl p-6 sm:p-8" aria-labelledby={`${id}-title`}>
             <div class="flex flex-wrap items-baseline justify-between gap-3">
-              <h2 id={`${id}-title`} class="font-display text-[1.875rem] font-bold tracking-[-0.01em]">
+              <h2 id={`${id}-title`} class="font-display text-[1.875rem] font-semibold">
                 {data.name}
               </h2>
               <ul class="flex flex-wrap gap-2" aria-label="Technologies">
