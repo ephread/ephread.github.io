@@ -1,7 +1,4 @@
 ---
-import { Image } from "astro:assets";
-import apple from "../assets/images/apple.svg";
-
 // On the home page, links point at in-page anchors; elsewhere they go back home.
 const base = Astro.url.pathname === "/" ? "" : "/";
 
@@ -15,14 +12,7 @@ const links = [
   id="navigation"
   class="sticky top-0 z-1000 border-b border-transparent bg-beige/95 backdrop-blur transition-colors data-scrolled:border-line"
 >
-  <div class="wrap flex flex-wrap items-center justify-between gap-4 py-4 sm:py-5">
-    <a
-      href={`${base}#top`}
-      class="flex items-center gap-2.5 rounded-md font-display text-xl font-bold text-fg no-underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-teal"
-    >
-      <Image src={apple} alt="" class="size-6.5" />
-      Fred Maquin
-    </a>
+  <div class="wrap flex flex-wrap items-center justify-end gap-4 py-4 sm:py-5">
     <ul class="flex items-center gap-5 text-[.9375rem] font-medium sm:gap-7">
       {links.map(({ section, label }) => (
         <li class="max-sm:hidden">
