@@ -1,6 +1,7 @@
 # ephread.com
 
 My personal website, built with [Astro](https://astro.build) and [Tailwind CSS](https://tailwindcss.com).
+[AGENTS.md](AGENTS.md) has the site's history, the design decisions to keep and how changes are checked.
 
 ## Development
 
@@ -58,10 +59,12 @@ Unless explicitly stated otherwise, image and video assets, found respectively i
 `public/videos/`, are licensed under a
 [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License](http://creativecommons.org/licenses/by-nc-nd/4.0/).
 
-- The Swift logo is a trademark of Apple, Inc.
+- The Swift, SwiftUI, UIKit and WatchKit logos are trademarks of Apple, Inc.
 - The Realm logo is a trademark of Tightdb, Inc.
 - The Bluetooth logo is a trademark of Bluetooth SIG, Inc.
 - The Firebase and Jetpack Compose logos are trademarks of Google, Inc.
 - The Kotlin logo is a trademark of JetBrains s.r.o.
+- The GraphQL logo is a trademark of the GraphQL Foundation.
 - The GitHub logo is a trademark of GitHub, Inc. and the LinkedIn logo a trademark of LinkedIn Corporation.
+- The Keyoxide logo belongs to the Keyoxide project.
 - The Diabeloop and Crave Retail logos are trademarks of their respective owners.
